@@ -1,0 +1,12 @@
+[
+  {
+    "id": "experimenter-1",
+    "email": "experimenter@srh.de",
+    "password": "$2b$10$4Qm0KpjBl5kXlGIwVbQKn.nvThXw/abIvUJWYoUrTl33NnxUsN1O6"
+  },
+  {
+    "id": "user1",
+    "email": "test@test.com",
+    "password": "$2b$10$sACVA98bY1pvtlf/Fbe5FuwdT6ZGB83r79YakI6rqRyZzbz4qGWuq"
+  }
+]

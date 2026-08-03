@@ -1,0 +1,14 @@
+[
+  {
+    "id": "PT-0031",
+    "dateOfBirth": "1954-03-12",
+    "condition": "PD",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "PT-0032",
+    "dateOfBirth": "1950-01-01",
+    "condition": "PD",
+    "createdAt": "2026-08-02T08:28:44.981Z"
+  }
+]

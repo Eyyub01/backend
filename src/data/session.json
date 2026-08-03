@@ -1,0 +1,38 @@
+[
+  {
+    "id": "45cba971-0d15-4065-90d1-f3f56d11bbe6",
+    "patientNumber": "P-0042",
+    "height": 176,
+    "age": 63,
+    "weight": 78.5,
+    "createdAt": "2026-07-07T13:58:59.714Z",
+    "properties": {
+      "room": "Lab 2",
+      "notes": "morning session"
+    }
+  },
+  {
+    "id": "8441c7fb-d772-448d-bf0c-c312476dfa68",
+    "patientNumber": "P-0031",
+    "height": 162,
+    "age": 71,
+    "weight": 65,
+    "createdAt": "2026-07-07T13:59:00.185Z",
+    "properties": {
+      "room": "Lab 1",
+      "notes": "afternoon session"
+    }
+  },
+  {
+    "id": "00eb9c12-360c-4919-ade4-1ec388e8edc1",
+    "patientNumber": "P-0055",
+    "height": 180,
+    "age": 58,
+    "weight": 83,
+    "createdAt": "2026-07-07T13:59:00.475Z",
+    "properties": {
+      "room": "Lab 2",
+      "notes": ""
+    }
+  }
+]
